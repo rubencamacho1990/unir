@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herramientas Digitales para Participación Activa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .tool-card { transition: all 0.3s ease; }
+        .tool-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .feature-icon { transition: transform 0.2s ease; }
+        .feature-icon:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">🚀 Herramientas Digitales</h1>
+            <p class="text-xl md:text-2xl font-light">Para la Participación Activa del Alumnado</p>
+            <div class="mt-6 inline-flex items-center bg-white/20 rounded-full px-6 py-2">
+                <span class="text-sm font-medium">✨ Todas las herramientas son GRATUITAS</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center space-x-8 py-4">
+                <a href="#herramientas" class="text-gray-600 hover:text-purple-600 font-medium transition-colors">Herramientas</a>
+                <a href="#ejemplos" class="text-gray-600 hover:text-purple-600 font-medium transition-colors">Ejemplos Prácticos</a>
+                <a href="#comparacion" class="text-gray-600 hover:text-purple-600 font-medium transition-colors">Comparación</a>
+                <a href="#recomendaciones" class="text-gray-600 hover:text-purple-600 font-medium transition-colors">Recomendaciones</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tools Section -->
+    <section id="herramientas" class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">🛠️ Herramientas Destacadas</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Padlet -->
+                <div class="tool-card bg-white rounded-xl shadow-lg p-6 border-l-4 border-pink-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📌</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Padlet</h3>
+                            <span class="text-sm text-pink-600 font-medium">Muro colaborativo</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-4">Crea muros digitales donde estudiantes pueden compartir ideas, imágenes y videos en tiempo real.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">💡 Casos de uso:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Lluvia de ideas colaborativa</li>
+                            <li>• Galería de proyectos estudiantiles</li>
+                            <li>• Preguntas y respuestas en vivo</li>
+                            <li>• Recopilación de recursos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">⚠️ Limitaciones gratuitas:</h4>
+                        <ul class="text-sm text-red-600 space-y-1">
+                            <li>• Máximo 3 padlets</li>
+                            <li>• Funciones básicas únicamente</li>
+                            <li>• Sin moderación avanzada</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://padlet.com" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center bg-pink-500 text-white px-4 py-2 rounded-lg hover:bg-pink-600 transition-colors">
+                        Visitar Padlet <span class="ml-2">🔗</span>
+                    </a>
+                </div>
+
+                <!-- Miro -->
+                <div class="tool-card bg-white rounded-xl shadow-lg p-6 border-l-4 border-blue-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">🎨</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Miro</h3>
+                            <span class="text-sm text-blue-600 font-medium">Pizarra infinita</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-4">Pizarra digital infinita para mapas mentales, diagramas y colaboración visual en tiempo real.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">💡 Casos de uso:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Mapas mentales colaborativos</li>
+                            <li>• Diagramas de flujo</li>
+                            <li>• Planificación de proyectos</li>
+                            <li>• Retrospectivas de clase</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">⚠️ Limitaciones gratuitas:</h4>
+                        <ul class="text-sm text-red-600 space-y-1">
+                            <li>• 3 tableros editables</li>
+                            <li>• Hasta 3 colaboradores</li>
+                            <li>• Plantillas básicas</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://miro.com" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors">
+                        Visitar Miro <span class="ml-2">🔗</span>
+                    </a>
+                </div>
+
+                <!-- Mural -->
+                <div class="tool-card bg-white rounded-xl shadow-lg p-6 border-l-4 border-green-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">🖼️</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Mural</h3>
+                            <span class="text-sm text-green-600 font-medium">Colaboración visual</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-4">Espacio de trabajo visual para facilitar la colaboración y el pensamiento creativo del equipo.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">💡 Casos de uso:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Sesiones de design thinking</li>
+                            <li>• Análisis FODA colaborativo</li>
+                            <li>• Storyboards digitales</li>
+                            <li>• Workshops interactivos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">⚠️ Limitaciones gratuitas:</h4>
+                        <ul class="text-sm text-red-600 space-y-1">
+                            <li>• 1 mural por vez</li>
+                            <li>• Funciones básicas</li>
+                            <li>• Sin integraciones avanzadas</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://mural.co" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors">
+                        Visitar Mural <span class="ml-2">🔗</span>
+                    </a>
+                </div>
+
+                <!-- Mentimeter -->
+                <div class="tool-card bg-white rounded-xl shadow-lg p-6 border-l-4 border-purple-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📊</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Mentimeter</h3>
+                            <span class="text-sm text-purple-600 font-medium">Encuestas interactivas</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-4">Crea presentaciones interactivas con encuestas, nubes de palabras y quizzes en tiempo real.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">💡 Casos de uso:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Encuestas de opinión instantáneas</li>
+                            <li>• Nubes de palabras colaborativas</li>
+                            <li>• Quizzes de evaluación</li>
+                            <li>• Feedback de sesiones</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">⚠️ Limitaciones gratuitas:</h4>
+                        <ul class="text-sm text-red-600 space-y-1">
+                            <li>• 2 preguntas por presentación</li>
+                            <li>• 5 quizzes por mes</li>
+                            <li>• Plantillas básicas</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://mentimeter.com" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center bg-purple-500 text-white px-4 py-2 rounded-lg hover:bg-purple-600 transition-colors">
+                        Visitar Mentimeter <span class="ml-2">🔗</span>
+                    </a>
+                </div>
+
+                <!-- Jamboard -->
+                <div class="tool-card bg-white rounded-xl shadow-lg p-6 border-l-4 border-yellow-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📝</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Google Jamboard</h3>
+                            <span class="text-sm text-yellow-600 font-medium">Pizarra digital</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-4">Pizarra digital de Google para colaboración en tiempo real con herramientas de dibujo y notas.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">💡 Casos de uso:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Resolución colaborativa de problemas</li>
+                            <li>• Dibujos y esquemas compartidos</li>
+                            <li>• Notas adhesivas digitales</li>
+                            <li>• Presentaciones visuales</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">⚠️ Limitaciones gratuitas:</h4>
+                        <ul class="text-sm text-red-600 space-y-1">
+                            <li>• Requiere cuenta Google</li>
+                            <li>• Funciones básicas de dibujo</li>
+                            <li>• Almacenamiento limitado</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://jamboard.google.com" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                        Visitar Jamboard <span class="ml-2">🔗</span>
+                    </a>
+                </div>
+
+                <!-- Microsoft 365 -->
+                <div class="tool-card bg-white rounded-xl shadow-lg p-6 border-l-4 border-indigo-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📋</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Microsoft 365</h3>
+                            <span class="text-sm text-indigo-600 font-medium">Suite institucional</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 mb-4">Suite completa de herramientas colaborativas con licencia institucional UNIR: Word, PowerPoint, Forms, Teams y Excel.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">💡 Casos de uso:</h4>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li>• Documentos colaborativos en tiempo real (Word)</li>
+                            <li>• Presentaciones grupales interactivas (PowerPoint)</li>
+                            <li>• Encuestas y cuestionarios (Forms)</li>
+                            <li>• Hojas de cálculo compartidas (Excel)</li>
+                            <li>• Videoconferencias y clases (Teams)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">✅ Ventajas licencia UNIR:</h4>
+                        <ul class="text-sm text-green-600 space-y-1">
+                            <li>• Acceso completo a todas las funciones</li>
+                            <li>• 1TB de almacenamiento OneDrive</li>
+                            <li>• Integración total con plataforma UNIR</li>
+                            <li>• Soporte técnico institucional</li>
+                        </ul>
+                    </div>
+                    
+                    <a href="https://office.com" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 transition-colors">
+                        Visitar Microsoft 365 <span class="ml-2">🔗</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section id="comparacion" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">📊 Comparación Rápida</h2>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="px-6 py-4 text-left font-semibold text-gray-800">Herramienta</th>
+                            <th class="px-6 py-4 text-center font-semibold text-gray-800">Facilidad de uso</th>
+                            <th class="px-6 py-4 text-center font-semibold text-gray-800">Colaboración</th>
+                            <th class="px-6 py-4 text-center font-semibold text-gray-800">Tiempo de setup</th>
+                            <th class="px-6 py-4 text-center font-semibold text-gray-800">Mejor para</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-medium text-gray-800">Padlet</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">2 min</td>
+                            <td class="px-6 py-4 text-center text-sm">Lluvia de ideas</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-medium text-gray-800">Miro</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">5 min</td>
+                            <td class="px-6 py-4 text-center text-sm">Mapas mentales</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-medium text-gray-800">Mentimeter</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">3 min</td>
+                            <td class="px-6 py-4 text-center text-sm">Encuestas live</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-medium text-gray-800">Jamboard</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">1 min</td>
+                            <td class="px-6 py-4 text-center text-sm">Pizarra simple</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-medium text-gray-800">Microsoft 365</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">⭐⭐⭐⭐⭐</td>
+                            <td class="px-6 py-4 text-center">3 min</td>
+                            <td class="px-6 py-4 text-center text-sm">Trabajo institucional</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practical Examples -->
+    <section id="ejemplos" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">🎯 Ejemplos Prácticos en el Aula</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-3xl mx-auto">Descubre cómo usar cada herramienta para trabajar preguntas complejas del sistema educativo español con tus estudiantes</p>
+            
+            <div class="space-y-12">
+                <!-- Padlet Example -->
+                <div class="bg-white rounded-xl shadow-lg p-8 border-l-4 border-pink-500">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📌</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Padlet: Análisis Colaborativo de Reformas Educativas</h3>
+                            <span class="text-pink-600 font-medium">Modelo 4P - Basado en Problemas • 40-45 minutos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-pink-50 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-gray-800 mb-3">🎯 Problema a resolver:</h4>
+                        <p class="text-gray-700 italic">"¿De qué manera crees que las diferentes reformas educativas han influido en la calidad e inclusión del sistema educativo español?"</p>
+                        <div class="mt-3 p-3 bg-white rounded border-l-4 border-pink-400">
+                            <p class="text-sm text-gray-600"><strong>Contexto:</strong> Un centro educativo debe justificar ante la comunidad educativa los cambios implementados tras cada reforma. Necesitan evidencias del impacto real.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🚀 Secuencia 4P (45 min):</h4>
+                            <ol class="text-sm text-gray-600 space-y-2">
+                                <li><strong>1. Presentación del problema (5 min):</strong> Contextualización y creación del Padlet con columnas por reforma</li>
+                                <li><strong>2. Investigación grupal (15 min):</strong> Equipos analizan impacto de cada reforma en calidad e inclusión</li>
+                                <li><strong>3. Construcción colaborativa (15 min):</strong> Aportación de evidencias, casos y datos al muro</li>
+                                <li><strong>4. Síntesis y propuestas (10 min):</strong> Identificación de patrones y recomendaciones para el centro</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">💡 Ventajas pedagógicas:</h4>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li>• <strong>Participación simultánea:</strong> Todos contribuyen al mismo tiempo</li>
+                                <li>• <strong>Diversidad de perspectivas:</strong> Se recogen múltiples puntos de vista</li>
+                                <li>• <strong>Construcción colectiva:</strong> El conocimiento se construye entre todos</li>
+                                <li>• <strong>Registro permanente:</strong> Queda documentado para futuras consultas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Miro Example -->
+                <div class="bg-white rounded-xl shadow-lg p-8 border-l-4 border-blue-500">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">🎨</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Miro: Resolución Visual del Dilema Descentralización</h3>
+                            <span class="text-blue-600 font-medium">Modelo 4P - Basado en Problemas • 40-45 minutos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-blue-50 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-gray-800 mb-3">🎯 Problema a resolver:</h4>
+                        <p class="text-gray-700 italic">"¿Crees que el modelo educativo descentralizado en España favorece una educación equitativa y adaptada al contexto, o por el contrario contribuye a generar desigualdades entre territorios?"</p>
+                        <div class="mt-3 p-3 bg-white rounded border-l-4 border-blue-400">
+                            <p class="text-sm text-gray-600"><strong>Contexto:</strong> El Ministerio de Educación debe decidir si mantener, modificar o centralizar el sistema actual. Necesitan un informe fundamentado con propuestas concretas.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🚀 Secuencia 4P (45 min):</h4>
+                            <ol class="text-sm text-gray-600 space-y-2">
+                                <li><strong>1. Planteamiento del dilema (5 min):</strong> Presentación del problema y creación del mapa base</li>
+                                <li><strong>2. Investigación territorial (15 min):</strong> Grupos analizan diferentes CCAA y sus resultados</li>
+                                <li><strong>3. Mapeo colaborativo (15 min):</strong> Construcción visual de ventajas, desventajas y evidencias</li>
+                                <li><strong>4. Propuesta de solución (10 min):</strong> Recomendaciones fundamentadas para el Ministerio</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🎯 Elementos del mapa:</h4>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li>• <strong>Ventajas:</strong> Adaptación local, diversidad cultural, autonomía</li>
+                                <li>• <strong>Desventajas:</strong> Desigualdades, complejidad, movilidad</li>
+                                <li>• <strong>Ejemplos concretos:</strong> Casos de éxito y problemáticas</li>
+                                <li>• <strong>Propuestas:</strong> Soluciones para mejorar el sistema</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mentimeter Example -->
+                <div class="bg-white rounded-xl shadow-lg p-8 border-l-4 border-purple-500">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📊</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Mentimeter: Decisión Estratégica Liderazgo vs Gestión</h3>
+                            <span class="text-purple-600 font-medium">Modelo 4P - Basado en Problemas • 40-45 minutos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-purple-50 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-gray-800 mb-3">🎯 Problema a resolver:</h4>
+                        <p class="text-gray-700 italic">"Gestión educativa vs liderazgo educativo: ¿Qué modelo impulsa realmente la innovación y la mejora educativa?"</p>
+                        <div class="mt-3 p-3 bg-white rounded border-l-4 border-purple-400">
+                            <p class="text-sm text-gray-600"><strong>Contexto:</strong> Un centro educativo con bajo rendimiento debe elegir entre contratar un director con perfil gestor o uno con perfil de liderazgo transformacional. El consejo escolar necesita datos para decidir.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🚀 Secuencia 4P (45 min):</h4>
+                            <ol class="text-sm text-gray-600 space-y-2">
+                                <li><strong>1. Presentación del caso (5 min):</strong> Contexto del centro y perfiles de candidatos</li>
+                                <li><strong>2. Diagnóstico colaborativo (15 min):</strong> Encuestas sobre características y prioridades</li>
+                                <li><strong>3. Análisis de datos (15 min):</strong> Interpretación de resultados y debate fundamentado</li>
+                                <li><strong>4. Recomendación final (10 min):</strong> Propuesta justificada para el consejo escolar</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">📈 Análisis en tiempo real:</h4>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li>• <strong>Resultados inmediatos:</strong> Gráficos que muestran tendencias del grupo</li>
+                                <li>• <strong>Debate fundamentado:</strong> Datos reales para argumentar posiciones</li>
+                                <li>• <strong>Participación anónima:</strong> Opiniones más honestas y diversas</li>
+                                <li>• <strong>Engagement alto:</strong> Todos participan activamente</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Microsoft 365 Example -->
+                <div class="bg-white rounded-xl shadow-lg p-8 border-l-4 border-indigo-500">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📋</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Microsoft 365: Plan de Inclusión NEAE</h3>
+                            <span class="text-indigo-600 font-medium">Modelo 4P - Basado en Problemas • 40-45 minutos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-indigo-50 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-gray-800 mb-3">🎯 Problema a resolver:</h4>
+                        <p class="text-gray-700 italic">"¿Qué recursos, apoyos y colaboraciones consideras fundamentales para garantizar la inclusión del alumnado con NEAE en ESO, Bachillerato y FP?"</p>
+                        <div class="mt-3 p-3 bg-white rounded border-l-4 border-indigo-400">
+                            <p class="text-sm text-gray-600"><strong>Contexto:</strong> Un instituto ha detectado que el 15% de su alumnado tiene NEAE, pero carece de un plan integral. La dirección necesita una propuesta concreta y viable para el próximo curso.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🚀 Secuencia 4P (45 min):</h4>
+                            <ol class="text-sm text-gray-600 space-y-2">
+                                <li><strong>1. Análisis del problema (10 min):</strong> Revisión de datos del centro y normativa NEAE</li>
+                                <li><strong>2. Investigación colaborativa (15 min):</strong> Equipos investigan recursos, apoyos y colaboraciones</li>
+                                <li><strong>3. Construcción del plan (15 min):</strong> Elaboración colaborativa de propuestas en Word/PowerPoint</li>
+                                <li><strong>4. Presentación de soluciones (5 min):</strong> Síntesis de propuestas viables para la dirección</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🛠️ Herramientas integradas:</h4>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li><strong>• Word colaborativo:</strong> Documento compartido para el plan integral</li>
+                                <li><strong>• PowerPoint:</strong> Presentación ejecutiva para la dirección</li>
+                                <li><strong>• Forms:</strong> Diagnóstico rápido de necesidades del centro</li>
+                                <li><strong>• Excel:</strong> Presupuesto y cronograma de implementación</li>
+                                <li><strong>• Teams:</strong> Coordinación en tiempo real entre equipos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jamboard Example -->
+                <div class="bg-white rounded-xl shadow-lg p-8 border-l-4 border-yellow-500">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📝</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Jamboard: Diseño de Clase del Docente S.XXI</h3>
+                            <span class="text-yellow-600 font-medium">Modelo 4P - Basado en Problemas • 40-45 minutos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-yellow-50 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-gray-800 mb-3">🎯 Problema a resolver:</h4>
+                        <p class="text-gray-700 italic">"¿Cómo integrarías en tu futura práctica educativa las competencias clave del docente del siglo XXI en una situación de aula concreta?"</p>
+                        <div class="mt-3 p-3 bg-white rounded border-l-4 border-yellow-400">
+                            <p class="text-sm text-gray-600"><strong>Contexto:</strong> Eres un docente novel que debe diseñar su primera clase para un grupo diverso de 25 estudiantes de ESO. Necesitas integrar competencias digitales, metodologías activas y atención a la diversidad.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🚀 Secuencia 4P (45 min):</h4>
+                            <ol class="text-sm text-gray-600 space-y-2">
+                                <li><strong>1. Análisis del contexto (5 min):</strong> Características del grupo y objetivos de aprendizaje</li>
+                                <li><strong>2. Mapeo de competencias (15 min):</strong> Identificación visual de competencias necesarias</li>
+                                <li><strong>3. Diseño colaborativo (20 min):</strong> Construcción de la secuencia didáctica ideal</li>
+                                <li><strong>4. Validación y ajustes (5 min):</strong> Revisión de viabilidad y coherencia</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🎨 Organización visual:</h4>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li><strong>• Zona 1:</strong> Perfil del grupo (diversidad, necesidades)</li>
+                                <li><strong>• Zona 2:</strong> Competencias digitales aplicadas</li>
+                                <li><strong>• Zona 3:</strong> Metodologías activas seleccionadas</li>
+                                <li><strong>• Zona 4:</strong> Estrategias de atención a la diversidad</li>
+                                <li><strong>• Centro:</strong> Secuencia didáctica integrada</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mural Example -->
+                <div class="bg-white rounded-xl shadow-lg p-8 border-l-4 border-green-500">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">🖼️</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Mural: Estrategia de Apertura al Entorno</h3>
+                            <span class="text-green-600 font-medium">Modelo 4P - Basado en Problemas • 40-45 minutos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-green-50 rounded-lg p-6 mb-6">
+                        <h4 class="font-bold text-gray-800 mb-3">🎯 Problema a resolver:</h4>
+                        <p class="text-gray-700 italic">"¿Qué acciones concretas debería impulsar un centro educativo para fortalecer su vínculo con el entorno social, familiar y profesional?"</p>
+                        <div class="mt-3 p-3 bg-white rounded border-l-4 border-green-400">
+                            <p class="text-sm text-gray-600"><strong>Contexto:</strong> Un instituto público ha perdido conexión con su entorno. Las familias participan poco, las empresas locales no colaboran y la comunidad ve el centro como ajeno. El equipo directivo necesita un plan de acción inmediato.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🚀 Secuencia 4P (45 min):</h4>
+                            <ol class="text-sm text-gray-600 space-y-2">
+                                <li><strong>1. Diagnóstico del problema (10 min):</strong> Mapeo de la situación actual y barreras</li>
+                                <li><strong>2. Identificación de actores (10 min):</strong> Familias, empresas, asociaciones, instituciones</li>
+                                <li><strong>3. Diseño de estrategias (20 min):</strong> Acciones concretas y viables usando Design Thinking</li>
+                                <li><strong>4. Plan de implementación (5 min):</strong> Cronograma y responsables para el equipo directivo</li>
+                            </ol>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800 mb-3">🎯 Resultados esperados:</h4>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li>• <strong>Propuestas innovadoras:</strong> Soluciones creativas y viables</li>
+                                <li>• <strong>Enfoque centrado en usuarios:</strong> Familias, empresas, sociedad</li>
+                                <li>• <strong>Prototipado rápido:</strong> Ideas tangibles y testeable</li>
+                                <li>• <strong>Colaboración efectiva:</strong> Trabajo en equipo estructurado</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendations -->
+    <section id="recomendaciones" class="py-16 bg-gradient-to-br from-blue-50 to-purple-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">💡 Recomendaciones de Uso</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold text-green-600 mb-4 flex items-center">
+                        <span class="mr-3">✅</span> Mejores Prácticas
+                    </h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span><strong>Prueba antes:</strong> Familiarízate con la herramienta antes de usarla en clase</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span><strong>Instrucciones claras:</strong> Proporciona guías paso a paso a los estudiantes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span><strong>Tiempo limitado:</strong> Establece límites de tiempo para mantener el foco</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span><strong>Moderación activa:</strong> Supervisa las contribuciones en tiempo real</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span><strong>Plan B:</strong> Ten siempre una alternativa por si falla la tecnología</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold text-red-600 mb-4 flex items-center">
+                        <span class="mr-3">⚠️</span> Qué Evitar
+                    </h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-3 mt-1">•</span>
+                            <span><strong>Sobrecargar:</strong> No uses múltiples herramientas en una sola sesión</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-3 mt-1">•</span>
+                            <span><strong>Sin objetivos:</strong> Define claramente qué quieres lograr</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-3 mt-1">•</span>
+                            <span><strong>Ignorar limitaciones:</strong> Conoce las restricciones de la versión gratuita</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-3 mt-1">•</span>
+                            <span><strong>Falta de seguimiento:</strong> Siempre cierra con una reflexión o síntesis</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-3 mt-1">•</span>
+                            <span><strong>Acceso desigual:</strong> Verifica que todos tengan dispositivos/internet</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Quick Start Guide -->
+            <div class="mt-12 bg-white rounded-xl shadow-lg p-8">
+                <h3 class="text-2xl font-bold text-center text-gray-800 mb-8">🚀 Guía de Inicio Rápido</h3>
+                
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">1️⃣</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Elige la herramienta</h4>
+                        <p class="text-sm text-gray-600">Según tu objetivo pedagógico y tipo de actividad</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">2️⃣</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Prepara el contenido</h4>
+                        <p class="text-sm text-gray-600">Crea la actividad y prueba su funcionamiento</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">3️⃣</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Comparte el acceso</h4>
+                        <p class="text-sm text-gray-600">Proporciona enlaces o códigos a los estudiantes</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">4️⃣</span>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2">Facilita y cierra</h4>
+                        <p class="text-sm text-gray-600">Modera la actividad y sintetiza resultados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-xl font-bold mb-4">🎯 ¿Listo para transformar tu aula?</h3>
+            <p class="text-gray-300 mb-6">Estas herramientas te ayudarán a crear experiencias de aprendizaje más dinámicas e interactivas</p>
+            <div class="flex justify-center space-x-4 text-sm text-gray-400">
+                <span>📚 Educación Digital</span>
+                <span>•</span>
+                <span>🤝 Colaboración</span>
+                <span>•</span>
+                <span>💡 Innovación Pedagógica</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all tool cards
+        document.querySelectorAll('.tool-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9818390b92023924',t:'MTc1ODI3NTg4OC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
